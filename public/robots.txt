@@ -1,0 +1,11 @@
+# Robots.txt for Cliffhanger Jeans
+# https://cliffhangerthejeans.com/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /checkout
+Disallow: /api/
+
+# Sitemap Location for Google Search Console & Search Crawlers
+Sitemap: https://cliffhangerthejeans.com/sitemap.xml
